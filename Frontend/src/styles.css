@@ -1,0 +1,8 @@
+body{font:16px/1.5 system-ui;background:#f3f5f7;color:#173451}
+main{max-width:1050px;margin:5vh auto;padding:2rem;background:white;overflow:auto}
+form{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+input,button,select,textarea{display:block;padding:10px;border:1px solid #bacad4;border-radius:6px}
+button{display:inline-block;color:white;background:#08655d;cursor:pointer}
+table,textarea{width:100%;margin:20px 0;text-align:left}
+textarea{height:220px}td,th{padding:10px;border-bottom:1px solid #ddd}
+[role=alert]{color:#922d20}
